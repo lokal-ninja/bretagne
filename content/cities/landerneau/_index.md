@@ -1,6 +1,6 @@
 ---
 title: Landerneau
 url: /landerneau/
-latitude: 48.451
-longitude: -4.251
+latitude: 48.45
+longitude: -4.263
 ---
